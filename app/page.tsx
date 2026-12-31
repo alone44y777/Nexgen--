@@ -52,10 +52,10 @@ export default async function Home() {
             <p className="mt-3 font-head text-xl font-bold text-accent">NexGen Tech</p>
             <p className="font-mono text-xs text-muted">Next Generation Tech</p>
             <div className="mt-5 space-y-4 text-muted">
-              <p>NexGen Tech Zone is a Pakistan-based technology initiative dedicated to making useful digital resources more accessible to everyone.</p>
-              <p>Our mission is to help people discover practical online tools, explore emerging technologies, and improve their digital skills through a simple, centralized platform.</p>
-              <p>We believe technology should empower everyone. That is why we aim to bring useful resources together in one convenient destination, offering free tools and resources wherever possible.</p>
-              <p>Built around curiosity, creativity, and innovation, NexGen Tech Zone represents our vision of a smarter and more connected digital future.</p>
+              <p>NEXGEN IS POWER BY DARK EMPIRE TECH TO PROVIDE FREE TOOLS AND API FOR ALL STUDENTS AND BIGNERS ITS HELP YOU GET FREE TOOLS</p>
+              <p>WE PROVIDE YOU FREE API FOR YOUR PROJECT AND TOOLS AND BOT AND FOR MUCH OTHER. PROJECT WHICH IS NESSECCRY FOR YOU AND THANKS FOR YOU TO EXPLORE US</p>
+              <p>I'M GLAD THAT YOU ARE START A BEST JOURNEY WITH US IF YOU WANT TO ANY TYPE OF SUPPORT THEN TELL ME I HOPE I HELP YOU SOON IF YOU WANT TO GROW AND YOU HAVE SKILL THEN CONTACT WITH ME I SUPPORT YOU INSHALLAH .</p>
+              <p>𝗔-𝗣𝗥𝗢𝗝𝗘𝗖𝗧-𝗢𝗙-𝗘𝗠𝗣𝗜𝗥𝗘-𝗧𝗘𝗖𝗛-𝗧𝗢-𝗣𝗥𝗢𝗩𝗜𝗗𝗘-𝗙𝗥𝗘𝗘-𝗧𝗢𝗢𝗟𝗦-𝗙𝗢𝗥-𝗔𝗟𝗟-𝗠𝗘𝗠𝗕𝗘𝗥𝗦. 𝗡𝗢𝗧𝗘 . 𝗕𝗘 𝗔𝗟𝗘𝗥𝗧 𝗙𝗥𝗢𝗠 𝗦𝗖𝗔𝗠𝗠𝗘𝗥𝗦 𝗪𝗘 𝗚𝗜𝗩𝗘 𝗘𝗩𝗘𝗥𝗧𝗛𝗜𝗡𝗚 𝗜𝗦 𝗙𝗥𝗘𝗘 𝗡𝗢𝗧 𝗣𝗔𝗜𝗗 𝗜𝗙 𝗬𝗢𝗨 𝗚𝗘𝗧 𝗣𝗔𝗜𝗗 𝗧𝗛𝗘𝗡 𝗖𝗢𝗡𝗧𝗔𝗖𝗧 𝗪𝗜𝗧𝗛 𝗠𝗘  ᴛʜᴀɴᴋs ғᴏʀ ʏᴏᴜʀ ᴛɪᴍᴇ </p>
             </div>
             <p className="mt-6 font-head font-bold tracking-widest text-accent">EXPLORE. LEARN. CREATE. EVOLVE.</p>
           </div>
